@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.18.0 (TeX Live 2025/dev/Debian)  (format=lualatex 2025.7.10)  25 NOV 2026 19:53
+This is LuaHBTeX, Version 1.18.0 (TeX Live 2025/dev/Debian)  (format=lualatex 2025.7.10)  30 NOV 2026 18:09
  restricted system commands enabled.
  file:line:error style messages enabled.
 **happypill.tex
@@ -1144,41 +1144,41 @@ Excluding 'comment' comment.
 Excluding comment 'draftcomment' Excluding comment 'badmathcomment'
 Excluding comment 'showworkcomment'
 Class revtex4-2 Info: Unrecognized array package. Please update this document c
-lass! (Proceeding with fingers crossed.) on input line 293.
+lass! (Proceeding with fingers crossed.) on input line 295.
 
 
 Class revtex4-2 Warning: Failed to patch the float package.
 
 Class revtex4-2 Info: Patching unrecognized longtable package. (Proceeding with
- fingers crossed) on input line 293.
-Class revtex4-2 Info: cite was not loaded (OK!) on input line 293.
-Class revtex4-2 Info: mcite was not loaded (OK!) on input line 293.
-Class revtex4-2 Info: multicol was not loaded (OK!) on input line 293.
+ fingers crossed) on input line 295.
+Class revtex4-2 Info: cite was not loaded (OK!) on input line 295.
+Class revtex4-2 Info: mcite was not loaded (OK!) on input line 295.
+Class revtex4-2 Info: multicol was not loaded (OK!) on input line 295.
 Package translations Info: No language package found. I am going to use `englis
-h' as default language. on input line 293.
+h' as default language. on input line 295.
 (./happypill.aux)
 \openout1 = happypill.aux
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 293.
-LaTeX Font Info:    ... okay on input line 293.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 295.
+LaTeX Font Info:    ... okay on input line 295.
 
 (/usr/share/texlive/texmf-dist/tex/latex/translations/translations-basic-dictio
 nary-english.trsl
@@ -1186,7 +1186,7 @@ File: translations-basic-dictionary-english.trsl (english translation file `tra
 nslations-basic-dictionary')
 )
 Package translations Info: loading dictionary `translations-basic-dictionary' f
-or `english'. on input line 293.
+or `english'. on input line 295.
 
 (/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
@@ -1218,14 +1218,14 @@ G,.JBIG2,.JB2,.eps]
 File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
 e
 ))
-Package hyperref Info: Link coloring ON on input line 293.
+Package hyperref Info: Link coloring ON on input line 295.
 
 (./happypill.out) (./happypill.out)
 \@outlinefile=\write6
 
 \openout6 = happypill.out
 
-Package chemgreek Info: Activating mapping `default' on line 293.
+Package chemgreek Info: Activating mapping `default' on line 295.
 
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
@@ -1238,141 +1238,168 @@ Package: fr-longtable 2007/11/28 v0.1b (beta) floatrow: additions for longtable
 \c@FBLTpage=\count397
 )
 \c@lstlisting=\count398
-Class revtex4-2 Info: Taking \maketitle back from hyperref on input line 293.
+Class revtex4-2 Info: Taking \maketitle back from hyperref on input line 295.
 
 \openout3 = happypillNotes.bib
 
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 322--323
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 329--330
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 322--323
+Underfull \hbox (badness 10000) in paragraph at lines 329--330
 
  []
 
-LaTeX Font Info:    Trying to load font information for U+msa on input line 359
+LaTeX Font Info:    Trying to load font information for U+msa on input line 333
 .
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 359
+LaTeX Font Info:    Trying to load font information for U+msb on input line 333
 .
 
 (/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-) (./happypill.toc
-[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}])
+)
+Overfull \hbox (10.0pt too wide) in paragraph at lines 331--334
+[]$[]$ 
+ []
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] (./happypill.toc)
 \tf@toc=\write7
 
 \openout7 = happypill.toc
- [2]
-<keep/happy2020_12_16.jpg, id=158, 1204.5pt x 1606.0pt>
+
+[2]
+<keep/happy2020_12_16.jpg, id=166, 1204.5pt x 1606.0pt>
 File: keep/happy2020_12_16.jpg Graphic file (type jpg)
 <use keep/happy2020_12_16.jpg>
-Package luatex.def Info: keep/happy2020_12_16.jpg  used on input line 464.
+Package luatex.def Info: keep/happy2020_12_16.jpg  used on input line 483.
 (luatex.def)             Requested size: 289.0859pt x 216.80064pt.
-<keep/happy2026_11_9.jpg, id=159, 8190.6pt x 6167.04pt>
+<keep/happy2026_11_9.jpg, id=167, 8190.6pt x 6167.04pt>
 File: keep/happy2026_11_9.jpg Graphic file (type jpg)
 <use keep/happy2026_11_9.jpg>
-Package luatex.def Info: keep/happy2026_11_9.jpg  used on input line 465.
+Package luatex.def Info: keep/happy2026_11_9.jpg  used on input line 484.
 (luatex.def)             Requested size: 289.07487pt x 216.80946pt.
  [3<./keep/happy2020_12_16.jpg>]
-<keep/happyclaireweght.pdf, id=187, 505.89pt x 505.89pt>
+<keep/happyclaireweght.pdf, id=197, 505.89pt x 505.89pt>
 File: keep/happyclaireweght.pdf Graphic file (type pdf)
 <use keep/happyclaireweght.pdf>
-Package luatex.def Info: keep/happyclaireweght.pdf  used on input line 468.
+Package luatex.def Info: keep/happyclaireweght.pdf  used on input line 487.
 (luatex.def)             Requested size: 289.08589pt x 216.81056pt.
  [4<./keep/happy2026_11_9.jpg><./keep/happyclaireweght.pdf>]
-<keep/happy_soy.jpg, id=202, 937.5025pt x 602.25pt>
+
+LaTeX Warning: Reference `fig:happy_soy.jpg' on page 5 undefined on input line 
+593.
+
+<keep/happy_soy.jpg, id=211, 937.5025pt x 602.25pt>
 File: keep/happy_soy.jpg Graphic file (type jpg)
 <use keep/happy_soy.jpg>
-Package luatex.def Info: keep/happy_soy.jpg  used on input line 567.
+Package luatex.def Info: keep/happy_soy.jpg  used on input line 597.
 (luatex.def)             Requested size: 289.07782pt x 216.80983pt.
-
 [5]
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 573--574
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 603--604
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 573--574
+Underfull \hbox (badness 10000) in paragraph at lines 603--604
 
  []
 
 
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 616--617
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 623--624
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 616--617
+Underfull \hbox (badness 10000) in paragraph at lines 623--624
+
+ []
+
+
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 648--649
+[][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 648--649
 
  []
 
 [6<./keep/happy_soy.jpg>]
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 653--654
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 685--686
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 653--654
+Underfull \hbox (badness 10000) in paragraph at lines 685--686
 
  []
 
 
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 696--697
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 728--729
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 696--697
+Underfull \hbox (badness 10000) in paragraph at lines 728--729
 
  []
 
 
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 709--711
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 741--743
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 709--711
+Underfull \hbox (badness 10000) in paragraph at lines 741--743
 
  []
 
 
-Overfull \vbox (1.15672pt too high) has occurred while \output is active []
+Overfull \vbox (1.27672pt too high) has occurred while \output is active []
 
 
 [7]
-<keep/Sildenafil_structure.pdf, id=284, 487.30553pt x 272.05879pt>
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 779--780
+[][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 779--780
+
+ []
+
+<keep/Sildenafil_structure.pdf, id=292, 487.30553pt x 272.05879pt>
 File: keep/Sildenafil_structure.pdf Graphic file (type pdf)
 <use keep/Sildenafil_structure.pdf>
-Package luatex.def Info: keep/Sildenafil_structure.pdf  used on input line 826.
+Package luatex.def Info: keep/Sildenafil_structure.pdf  used on input line 861.
 
 (luatex.def)             Requested size: 216.81pt x 121.04294pt.
-<keep/Pimobendan.pdf, id=289, 498.21114pt x 190.16043pt>
+<keep/Pimobendan.pdf, id=297, 498.21114pt x 190.16043pt>
 File: keep/Pimobendan.pdf Graphic file (type pdf)
 <use keep/Pimobendan.pdf>
-Package luatex.def Info: keep/Pimobendan.pdf  used on input line 837.
+Package luatex.def Info: keep/Pimobendan.pdf  used on input line 872.
 (luatex.def)             Requested size: 216.81pt x 82.75392pt.
- [8<./keep/Sildenafil_structure.pdf><./keep/Pimobendan.pdf>] [9]
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 996--997
+[8<./keep/Sildenafil_structure.pdf>] [9<./keep/Pimobendan.pdf>]
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 1049--1050
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 996--997
+Underfull \hbox (badness 10000) in paragraph at lines 1049--1050
 
  []
 
 
-Overfull \hbox (23.45999pt too wide) in paragraph at lines 1021--1022
+Overfull \hbox (23.45999pt too wide) in paragraph at lines 1074--1075
 [][]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 1021--1022
+Underfull \hbox (badness 10000) in paragraph at lines 1074--1075
 
  []
 
@@ -1383,25 +1410,25 @@ Underfull \hbox (badness 7759) in paragraph at lines 40--44
  []
 
 [12]
-Underfull \hbox (badness 6380) in paragraph at lines 279--286
+Underfull \hbox (badness 6380) in paragraph at lines 286--293
 []\TU/lmr/m/n/9 Cem Yaln Klnç, Se-la-hat-tin Öz-can, Ethem Acar, UUx011f[bad 
 vv=287]ur Tiftikçi, Serkan Aykut, and
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 288--294
+Underfull \hbox (badness 10000) in paragraph at lines 295--301
 []\TU/lmr/m/n/9 Tingmin Koe.  Krill oil test fail-ures: Us-made prod-ucts un-der
  fire in south ko-rea for al-
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 288--294
+Underfull \hbox (badness 10000) in paragraph at lines 295--301
 \TU/lmr/m/n/9 leged adul-ter-ation.  01 2022.  URL: [][]$\TU/lmtt/m/n/9 https://
 www.nutraingredients.com/Article/2022/01/19/
  []
 
 [13] [14]
-Underfull \hbox (badness 10000) in paragraph at lines 596--601
+Underfull \hbox (badness 10000) in paragraph at lines 633--638
 \TU/lmtt/m/n/9 com/books/edition/Fundamentals_of_Veterinary_Pathophysiolo/wRtbEQ
 AAQBAJ?hl=en&gbpv=1&dq=heartworm+mmvd+
  []
@@ -1413,37 +1440,42 @@ AAQBAJ?hl=en&gbpv=1&dq=heartworm+mmvd+
 \openout4 = comment.cut
 
 Straight input of comment.cut. (./comment.cut Excluding 'comment' comment.
-Excluding 'comment' comment.
+(./keep/falltable.tex [17]) [18] Excluding 'comment' comment.
 (/home/documents/latex/share/includes/disclaimer-gaslight.tex)
-(/home/documents/latex/share/includes/disclaimer-status.tex) (./releases.tex)
-Overfull \hbox (10.0pt too wide) in paragraph at lines 89--94
+(/home/documents/latex/share/includes/disclaimer-status.tex) [19]
+(./releases.tex)
+Overfull \hbox (10.0pt too wide) in paragraph at lines 95--100
 []$[]$ 
  []
 
-Excluding 'comment' comment. [17]
+Excluding 'comment' comment.
 Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
-nput line 108.
- (./happypill.bundle_checksums [18])) [19]
+nput line 114.
+ (./happypill.bundle_checksums [20])) [21]
 (./happypill.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
  ***********
+
+
+LaTeX Warning: There were undefined references.
+
 Package rerunfilecheck Info: File `happypill.out' has not changed.
-(rerunfilecheck)             Checksum: F5217C7ECFA0A2B5402545B75AE74D69;4418.
+(rerunfilecheck)             Checksum: EDDA68D97B356D443ACE253E650861D2;4703.
 )
 
 Here is how much of LuaTeX's memory you used:
- 35345 strings out of 475512
- 596174,1373583 words of node,token memory allocated
- 1173 words of node memory still in use:
-   11 hlist, 2 vlist, 2 rule, 5 glue, 4 kern, 1 glyph, 60 attribute, 80 glue_spe
-c, 60 attribute_list, 45 pdf_action nodes
-   avail lists: 1:1,2:5186,3:1318,4:317,5:15909,6:179,7:24878,8:185,9:32146,10:4
-6,11:1892
- 57210 multiletter control sequences out of 65536+600000
+ 35387 strings out of 475512
+ 476939,1373583 words of node,token memory allocated
+ 1203 words of node memory still in use:
+   11 hlist, 2 vlist, 2 rule, 5 glue, 4 kern, 1 glyph, 63 attribute, 80 glue_spe
+c, 63 attribute_list, 48 pdf_action nodes
+   avail lists: 1:1,2:3744,3:1362,4:322,5:10706,6:161,7:24655,8:185,9:21765,10:4
+6,11:1402
+ 57229 multiletter control sequences out of 65536+600000
  82 fonts using 5770015 bytes
- 124i,12n,116p,678b,1416s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 124i,12n,116p,678b,1406s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/opentype/public/lm/lmmono10-regular.otf></usr/share/texm
 f/fonts/opentype/public/lm/lmmono9-regular.otf></usr/share/texmf/fonts/opentype/
 public/lm/lmmono8-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman
@@ -1452,14 +1484,16 @@ usr/share/texmf/fonts/opentype/public/lm/lmroman8-regular.otf></usr/share/texmf/
 fonts/opentype/public/lm/lmroman9-bold.otf></usr/share/texmf/fonts/opentype/publ
 ic/lm/lmroman9-regular.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman9-i
 talic.otf></usr/share/texmf/fonts/opentype/public/lm/lmroman12-bold.otf></usr/sh
-are/texmf/fonts/opentype/public/lm/lmroman10-bold.otf></usr/share/texmf/fonts/op
-entype/public/lm/lmroman10-regular.otf></usr/share/texlive/texmf-dist/fonts/type
-1/public/amsfonts/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
-/amsfonts/cm/cmsy7.pfb>
-Output written on happypill.pdf (19 pages, 12037383 bytes).
+are/texmf/fonts/opentype/public/lm/lmroman10-regular.otf></usr/share/texmf/fonts
+/opentype/public/lm/lmroman10-bold.otf></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmmi6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public
+/amsfonts/cm/cmr6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts
+/cm/cmsy6.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy
+7.pfb>
+Output written on happypill.pdf (21 pages, 12066991 bytes).
 
-PDF statistics: 759 PDF objects out of 1000 (max. 8388607)
- 681 compressed objects within 7 object streams
- 197 named destinations out of 1000 (max. 131072)
- 192 words of extra memory for PDF output out of 10000 (max. 100000000)
+PDF statistics: 814 PDF objects out of 1000 (max. 8388607)
+ 731 compressed objects within 8 object streams
+ 214 named destinations out of 1000 (max. 131072)
+ 200 words of extra memory for PDF output out of 10000 (max. 100000000)
 

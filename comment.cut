@@ -19,6 +19,12 @@ effectively to treat other dogs.
 
 \end{comment}
 
+\section{Diet Tables }
+\label{appendix:diets}
+{
+\expandableinput{keep/falltable.tex}
+}
+
 
 \section{Symbols, Abbreviations and Colloquialisms}
 

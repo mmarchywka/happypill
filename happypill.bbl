@@ -266,6 +266,13 @@ Christina~C Kao, Samuel~H Wedes, Jean~W Hsu, Kurt~M Bohren, Suzy~A Comhair,
 \newblock URL: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC4405713/}, \href
   {https://doi.org/10.1086/679720} {\path{doi:10.1086/679720}}.
 
+\bibitem{PMID40320870}
+E~Kaviani, F~Hajibabaie, N~Abedpoor, and K~Safavi.
+\newblock Synergic effects and possible mechanism of omega-6 fatty acids
+  (omega-6) on immune system, inflammation, and cancer.
+\newblock {\em Molecular nutrition \& food research}, 69(12):e70092, 2025.
+\newblock URL: \url{http://www.ncbi.nlm.nih.gov/pubmed/articles/40320870/}.
+
 \bibitem{Kim_Turski_Nose_Cardiac_Copper_Deficiency_Activates_2010}
 Byung-Eun Kim, Michelle~L. Turski, Yasuhiro Nose, Michelle Casad, Howard~A.
   Rockman, and Dennis~J. Thiele.
@@ -291,6 +298,14 @@ Tingmin Koe.
 \newblock 01 2022.
 \newblock URL:
   \url{https://www.nutraingredients.com/Article/2022/01/19/Krill-oil-test-failures-US-made-products-under-fire-in-South-Korea-for-alleged-adulteration/}.
+
+\bibitem{Kukula_Vitamin_brain_2026}
+Osman Kukula.
+\newblock Vitamin k in brain metabolism and cognitive function: mechanistic
+  evidence, human associations, and unresolved questions.
+\newblock {\em Metabolic Brain Disease}, 41(1):191, Aug 2026.
+\newblock \href {https://doi.org/10.1007/s11011-026-01962-1}
+  {\path{doi:10.1007/s11011-026-01962-1}}.
 
 \bibitem{PMC11540601}
 Ji~Yun Lee, Jun-Bae Hong, Bo-Kyung Kim, Seong~Bo Shim, Hae~Won Jang, and
@@ -347,6 +362,17 @@ Mike~J Marchywka.
   Charles Cox , Canton GA 30115, 3 2022.
 \newblock URL:
   \url{https://www.researchgate.net/publication/359504498_Happy_Again_Possible_Canine_Riboflavin_Deficiency}.
+
+\bibitem{marchywka-MJM-2022-015-0.10rg}
+Mike~J Marchywka.
+\newblock Recent vitamin k literature in the context of a non-monotonic
+  response curve : Local vs global optima and other speculation.
+\newblock techreport MJM-2022-015, not institutionalized, independent, 44
+  Crosscreek Trail Jasper GA 30143, 12 2022.
+\newblock URL:
+  \url{https://www.researchgate.net/publication/366642398_Recent_Vitamin_K_Literature_in_the_Conext_of_a_non-Monotonic_Response_Curve_Local_vs_Global_Optima_and_other_Speculation},
+  \href {https://doi.org/10.13140/RG.2.2.34218.29124}
+  {\path{doi:10.13140/RG.2.2.34218.29124}}.
 
 \bibitem{marchywka-MJM-2024-010-0.01rg}
 Mike~J Marchywka.
@@ -541,6 +567,17 @@ Maureen~S. Oldach, Yu~Ueda, Eric~S. Ontiveros, Samantha~L. Fousse, Lance~C.
 \newblock {\em BMC Veterinary Research}, 17(1):89, Feb 2021.
 \newblock \href {https://doi.org/10.1186/s12917-021-02799-9}
   {\path{doi:10.1186/s12917-021-02799-9}}.
+
+\bibitem{Ono_Hayashi_Tajima_Relationship_between_Vitamin_Intake_2022}
+Yasuki Ono, Koichi Hayashi, Atsushi Tajima, Hiroyuki Nakamura, Kuniko Sato,
+  Fumihiko Suzuki, Hiromasa Tsujiguchi, Akinori Hara, Takayuki Kannon, Sakae
+  Miyagi, Keita Suzuki, Masaharu Nakamura, Chie Takazawa, Aki Shibata, Hirohito
+  Tsuboi, Yukari Shimizu, Thao~Thi Thu~Nguyen, and Tadashi Konoshita.
+\newblock Relationship between vitamin intake and resilience based on sex in
+  middle-aged and older japanese adults: Results of the shika study.
+\newblock {\em Nutrients}, 14, 12 2022.
+\newblock \href {https://doi.org/10.3390/nu14235042}
+  {\path{doi:10.3390/nu14235042}}.
 
 \bibitem{Pariaut_Jung_Vila_Resolution_caval_syndrome_2020}
 Romain Pariaut, Seung~Woo Jung, Jorge Vila, and Daniel~K. Newhard.
@@ -772,5 +809,14 @@ Mariko Yata, Teresa~C. DeFrancesco, John~D. Bonagura, and Mark~G. Papich.
   2026.
 \newblock \href {https://doi.org/10.1111/jvp.70057}
   {\path{doi:10.1111/jvp.70057}}.
+
+\bibitem{Zhong_Astley_Chen_Borrelia_burgdorferi_infection_induces_2026}
+Yuelin Zhong, Eleanor~Louise Astley, Eric Chen, Emily Mu, Helen Conrad,
+  Jeffrey~S. Bourgeois, Linden~T. Hu, and Tanja Petnicki-Ocwieja.
+\newblock Borrelia burgdorferi infection induces characteristic reprogramming
+  in bone marrow cells.
+\newblock {\em iScience}, 29, 12 2026.
+\newblock \href {https://doi.org/10.1016/j.isci.2026.118281}
+  {\path{doi:10.1016/j.isci.2026.118281}}.
 
 \end{thebibliography}
